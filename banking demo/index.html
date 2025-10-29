@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Banking System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Banking Dashboard</h1>
+      <p> Manage your account</p>
+    </header>
+
+    <main>
+      <div class="card">
+        <h2>Create Account</h2>
+        <input type="text" id="name" placeholder="Enter your name">
+        <button class="btn">Create Account</button>
+      </div>
+
+      <div class="card">
+        <h2>Deposit Money</h2>
+        <input type="number" id="depositAmount" placeholder="Enter amount">
+        <button class="btn">Deposit</button>
+      </div>
+
+      <div class="card">
+        <h2>Withdraw Money</h2>
+        <input type="number" id="withdrawAmount" placeholder="Enter amount">
+        <button class="btn">Withdraw</button>
+      </div>
+
+      <div class="card">
+        <h2>Account Balance</h2>
+        <p id="balance">0</p>
+        <button class="btn">Check Balance</button>
+      </div>
+    </main>
+
+    <footer>
+      <p> • Designed By Developer Kunal</p>
+    </footer>
+  </div>
+</body>
+<script src="script.js"></script>
+</html>
